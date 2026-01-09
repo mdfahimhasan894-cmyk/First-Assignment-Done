@@ -1,0 +1,360 @@
+/* navbar  */
+
+.navbar {
+    background-color: #ffffff;
+    /* border: 1px solid #000000; */
++
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 32px; /* space between items */
+    padding: 0;
+    margin: 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 120px 16px 120px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+    font-size: 16px;
+    font-weight: bold;
+}
+.btn-outline button {
+
+    background-color: #388d5b;      
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    color: #ffffff;
+    height: 50px;
+}
+
+.btn-outline:hover {
+    background-color: #16a34a;
+    transform: translateY(-1px);
+    box-shadow: 0.1px soloid #000000;
+    border-radius: 8px;
+}
+body {
+    max-width: 100%;
+    width: auto;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+/* Heo section */
+
+.hero{
+    background-image: url("/assets/hero-bg.png");
+    background-size: cover;
+    background-position: full;
+    /* width: 1600px; */
+    height: 674px;`
+    
+}
+
+.hero-content{
+    display: block;
+    text-align: center;
+    padding: 70px 120px 134px 120px;
+}
+
+.hero-badge{
+    color: #30B868;
+    width: 183px;
+    height: 19px;
+    padding: 8px 12px 8px 12px;
+    b
+    
+}
+.hero-badge{
+    border-radius: 100px;
+    font-size: 14px bold;
+    font-weight: 500;
+    background-color: #ffffff;
+    font-weight: bold;  
+    
+}
+
+
+.hero-content h1{
+    font-size: 64px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-top: 24px;
+    font-style: Bold;
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 84px;
+}
+.hero-content h1 span{
+    color: #30B868;
+}
+
+.hero-content p{
+    color: #ffffff;
+    text-align: center;
+    font-size: 24px;
+    height: 60px;
+    line-height: 30px;
+    margin-top: 16px;
+}
+.hero-buttons{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.primary button{
+    background-color: #388d5b;      
+    padding: 16px 24px;
+    border-radius: 2px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    color: #dad8d8;
+}
+
+.primary button:hover {
+    background-color: #218646;
+    transform: translateY(-1px);
+    box-shadow: 0.1px soloid #000000;
+    border-radius: 2px;
+}
+
+.secondary button{    
+    padding: 16px 24px;
+    border-radius: 2px;
+    font-size: 16px;
+    font-weight: 600;
+    border: #ffffff solid 0.50px;
+    color: #ffffff;
+    background: none;
+}
+
+.primary .fa-arrow-right{
+    margin-left: 8px;
+}
+
+
+.secondary .fa-play{
+    margin-right: 8px;
+    background: none;
+}
+
+.secondary button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-1px);
+    box-shadow: 0.1px soloid #000000;
+    border-radius: 2px;
+}
+
+
+.div2 h2{
+    text-align: center;
+    margin-top: 60px;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.div2 p{
+    text-align: center;
+    margin-top: -16px;
+    font-size: 18px;
+    color: #555555;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 100px;
+}
+
+.card-info{
+    width: 300px;
+    height: 200px;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 40px 30px 30px 30px;
+    text-align: center;
+}
+
+.card-info img{
+    width: 64px;
+    height: 64px;
+}
+
+.card .card-info img{
+    width: 40px;
+    height: 40px;
+    background-color: #fa0317;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.div3 {
+    padding: 160px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-around;
+    display: flex;
+    background-color: ;
+}
+.div4 ul li{
+    list-style: none;
+    font-size: 15px;
+    color: #000000;
+    margin-left: -45px;
+    font-weight: bold;
+
+}
+
+.div4 ul li {
+    list-style: none;
+    padding-left: 30px;
+    background: url("/assets/CheckCircle.png") no-repeat left center;
+    background-size: 18px;
+}
+
+.div4 h3{
+    color: #218646;
+    font-size: 16px;
+    
+}
+
+.div4 h2{
+    font-size: 48px;
+    line-height: 58px;
+    text-spacing: 0%;
+    margin-bottom: -10px;
+}
+.div4 p{
+    padding-top: 10px;
+    color: #555555;
+    font-size: 16px;
+    line-height: 22px;
+    padding-bottom: 10px
+}
+
+.div4 ul li{
+    margin-top: 14px;
+}
+
+.div4 h3{
+    padding-bottom: -50px;
+    margin-bottom: -20px;
+}
+
+.div4 {
+    width: 40%;
+}
+.div5 {
+    width: 80%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center; 
+    align-items: center;  
+    text-align: center;
+    background-color: rgb(252, 247, 240);
+}
+.ready-section{
+    margin-top: 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.div5 .btn {
+       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.div5 h2{
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+.ready-section .div5 p {
+    font-size: 16px;
+    color: #6b6a6a;
+
+}
+
+
+#footer {
+    background: rgba(0, 25, 49, 1);
+    padding: 40px 0;
+    color: #fff;
+    height: 200px;
+    margin-top: 150px;
+}
+
+.footer-container {
+    max-width: 1500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+.footer-logo img {
+    max-width: 160px;
+}
+
+
+.footer-social {
+    text-align: right;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social-icon i {
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-icon i:hover {
+    color: #ff4d4d;
+}
+
+
+.footer-bottom {
+    margin-top: 80px;
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.8;
+    border-top: 0.1px solid rgb(71, 71, 71);
+    padding-bottom: -70px;
+    margin-bottom: -100px;
+}
+
+.footer-bottom p {
+    margin-top: 35px;
+}
